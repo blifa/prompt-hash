@@ -1,0 +1,14 @@
+{
+  "name": "prompt-hash",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Stable SHA-256 hashes for prompt bodies with variable normalization.",
+  "author": "Felix Dekker",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/*.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "start": "node --experimental-strip-types src/cli.ts"
+  }
+}
