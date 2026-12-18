@@ -26,6 +26,10 @@ test("jsonl parsing uses ids and default source ids", () => {
   assert.equal(records[1].id, "prompts.jsonl:2");
 });
 
+test("empty jsonl returns no records", () => {
+  assert.deepEqual(hashJsonl("\n\n", "empty.jsonl"), []);
+});
+
 test("jsonl reports malformed lines", () => {
   assert.throws(() => hashJsonl("{bad", "prompts.jsonl"), /prompts\.jsonl:1: invalid JSON/);
 });
